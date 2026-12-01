@@ -16,5 +16,6 @@ public class Proyecto_POO_G07 {
     public static void main(String[] args) {
         System.out.println("esto es una prueba de commits");
         System.out.println("RENZO ES FRAN");
+        System.out.println("RENZO ES taya");
     }    
 }
