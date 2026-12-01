@@ -23,6 +23,7 @@ public class Flat extends UnidadInmobiliaria {
         return 0;
     }
     
+    
 }
 
 
