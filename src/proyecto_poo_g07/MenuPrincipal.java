@@ -90,15 +90,16 @@ public class MenuPrincipal extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void AdminActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_AdminActionPerformed
-        // TODO add your handling code here:
+        Administrador admin = new Administrador();
+        admin.setVisible
     }//GEN-LAST:event_AdminActionPerformed
 
     private void AinmobiliarioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_AinmobiliarioActionPerformed
-        // TODO add your handling code here:
+        AsesorInmobiliario
     }//GEN-LAST:event_AinmobiliarioActionPerformed
 
     private void IngResidenteActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_IngResidenteActionPerformed
-        // TODO add your handling code here:
+        IngenieroResidente
     }//GEN-LAST:event_IngResidenteActionPerformed
 
     /**
