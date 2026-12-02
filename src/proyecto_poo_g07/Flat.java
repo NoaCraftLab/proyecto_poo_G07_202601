@@ -1,30 +1,17 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package proyecto_poo_g07;
 
-/**
- *
- * @author rlope
- */
 public class Flat extends UnidadInmobiliaria {
-
-    public Flat(String codigo, int piso, 
-            double areaTechada, double areaLibre, 
-            int dormitorios, String vista, 
-            double precioBasePorMetroCuadrado) {
-        super(codigo, piso, areaTechada, areaLibre, 
-                dormitorios, vista, precioBasePorMetroCuadrado);
+    public Flat(String codigo, String torre, int piso, double areaTechada,
+            double areaLibre, int dormitorios, String vista, double precioBasePorMetroCuadrado) {
+        super(codigo, torre, piso, areaTechada, areaLibre, dormitorios, vista, precioBasePorMetroCuadrado);
     }
 
     @Override
     public double calcularPrecio() {
-        return 0;
+        double precio = getAreaTechada() * getPrecioBasePorMetroCuadrado();
+        if (getPiso() >= 5) {
+            precio = precio + precio * 0.01 * (getPiso() - 4);
+        }
+        return precio;
     }
-    
-    
 }
-
-
-    
